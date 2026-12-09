@@ -49,13 +49,6 @@ I'm a CS student who enjoys turning ideas into working software. I'm focused on 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rdean123&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdean123&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ## 🤝 Let's Connect
 
 I'm always open to learning, collaborating on projects, and talking about software.
