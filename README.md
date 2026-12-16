@@ -21,7 +21,7 @@
  
 ```java
 class Rdean {
-    String[] building  = { "Java projects" };
+    String[] building  = { "Java projects, websites, apps, and more" };
     String[] learning  = { "React", "TypeScript", "modern web development" };
     String[] exploring = { "databases", "backend development" };
 }
