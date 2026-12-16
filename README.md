@@ -1,59 +1,41 @@
-<h1 align="center">Hi, I'm Rdean 👋</h1>
-
 <p align="center">
-  <b>Computer Science student</b> · Software Engineering · Full-Stack Development
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=46&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&height=70&lines=Hi%2C+I'm+Rdean" alt="Hi, I'm Rdean">
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=8B949E&center=true&vCenter=true&width=600&height=35&lines=Computer+Science+Student;Software+Engineering;Full-Stack+Development" alt="Computer Science Student, Software Engineering, Full-Stack Development">
 </p>
-
+ 
 <p align="center">
-  <a href="mailto:rdean12007@gmail.com"><img src="https://img.shields.io/badge/Email-rdean12007%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/rdean-lheir-de-torres-b4ab00430"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rdean12007@gmail.com"><kbd>&nbsp;Email&nbsp;</kbd></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rdean-lheir-de-torres-b4ab00430"><kbd>&nbsp;LinkedIn&nbsp;</kbd></a>
 </p>
-
+ 
 ---
-
-## 👨‍💻 About Me
-
-I'm a CS student who enjoys turning ideas into working software. I'm focused on becoming a well-rounded full-stack engineer, with strong fundamentals in problem-solving and a growing toolkit for building modern web apps.
-
-## 🔭 What I'm Working On
-
-- 🧠 Sharpening my programming and problem-solving skills
-- ☕ Building projects with **Java**
-- ⚛️ Learning **React**, **TypeScript**, and modern web development
-- 🗄️ Exploring **databases** and **backend development**
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
-
-## 🤝 Let's Connect
-
-I'm always open to learning, collaborating on projects, and talking about software.
-
-- 📧 **Email:** [rdean12007@gmail.com](mailto:rdean12007@gmail.com)
-- 💼 **LinkedIn:** [Rdean Lheir de Torres](https://www.linkedin.com/in/rdean-lheir-de-torres-b4ab00430)
-
-<p align="center"><i>⭐ Thanks for stopping by!</i></p>
+ 
+### `> about`
+ 
+> I enjoy turning ideas into working software.
+> My goal is to become a **well-rounded full-stack engineer** with strong problem-solving fundamentals.
+ 
+### `> currently`
+ 
+```java
+class Rdean {
+    String[] building  = { "Java projects" };
+    String[] learning  = { "React", "TypeScript", "modern web development" };
+    String[] exploring = { "databases", "backend development" };
+}
+```
+ 
+### `> stack`
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,py,html,css,react,nodejs,supabase,git,github,vscode,idea&perline=7" alt="Java, JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, Supabase, Git, GitHub, VS Code, IntelliJ IDEA">
+</p>
+ 
+---
+ 
+<p align="center">
+  <sub><i>Always open to learning and collaborating.</i></sub>
+</p>
+ 
