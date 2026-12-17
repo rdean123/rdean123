@@ -19,9 +19,13 @@
  
 ### `> currently`
 
-<p align="center">
-  <img src="./currently.svg" width="100%" alt="Building Java projects, websites, apps and side projects. Learning React, TypeScript and modern web development. Exploring databases and backend development.">
-</p>
+```java
+public class Rdean {
+    private final String[] building  = { "Java projects", "websites", "apps", "side projects" };
+    private final String[] learning  = { "React", "TypeScript", "modern web development" };
+    private final String[] exploring = { "databases", "backend development" };
+}
+```
  
 ### `> stack`
  
