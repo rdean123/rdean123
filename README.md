@@ -20,10 +20,10 @@
 ### `> currently`
  
 ```java
-class Rdean {
-    String[] building  = { "Java projects, websites, apps, and side projects" };
-    String[] learning  = { "React", "TypeScript", "modern web development" };
-    String[] exploring = { "databases", "backend development" };
+public class Rdean {
+    private final String[] building  = { "Java projects", "websites", "apps", "side projects" };
+    private final String[] learning  = { "React", "TypeScript", "modern web development" };
+    private final String[] exploring = { "databases", "backend development" };
 }
 ```
  
