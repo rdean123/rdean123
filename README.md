@@ -18,8 +18,6 @@
 > My goal is to become a **well-rounded full-stack engineer** with strong problem-solving fundamentals.
  
 ### `> currently`
- 
-### `> currently`
 
 <p align="center">
   <img src="./currently.svg" width="100%" alt="Building Java projects, websites, apps and side projects. Learning React, TypeScript and modern web development. Exploring databases and backend development.">
